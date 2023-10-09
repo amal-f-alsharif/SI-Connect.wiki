@@ -1,10 +1,10 @@
 ># Student
 >
->>Join group
+>>Log-in
 >
 >> Communicate with instructor by live chat
 >
->> Log-in
+>> Join group
 >
 >> Solve exercise
 
